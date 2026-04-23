@@ -1,0 +1,25 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  color: violet;}
+
+.content {
+  text-align: center;}
+
+.choices img {
+  margin: 25px;
+  cursor: pointer;
+  transition: transform 1.2s;}
+
+.choices img:hover {
+  transform: scale(1.5,1.5);}
